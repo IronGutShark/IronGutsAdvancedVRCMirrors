@@ -2,6 +2,8 @@
 
 A collection of modular, performance-optimized mirror and camera prefabs for VRChat worlds, featuring full VRChat `PlayerData` persistence so user preferences carry over across sessions.
 
+![Screenshot of the demo world showing the prefabs.](https://img.itch.zone/aW1nLzMyNTc2ODA4LnBuZw==/original/PqM9Lg.png)
+
 ## Included Prefabs
 
 ### 1. Mathematical Mirrors (360° Trigonometric Camera System)
