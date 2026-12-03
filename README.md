@@ -4,9 +4,9 @@ A collection of modular, performance-optimized mirror and camera prefabs for VRC
 
 ![Screenshot of the demo world showing the prefabs.](https://img.itch.zone/aW1nLzMyNTc2ODA4LnBuZw==/original/PqM9Lg.png)
 
-[## DEMO WORLD LINK](https://vrchat.com/home/world/wrld_4e0f1bc6-0560-49b1-ae96-bbb33cae4336)
+## [**DEMO WORLD LINK**](https://vrchat.com/home/world/wrld_4e0f1bc6-0560-49b1-ae96-bbb33cae4336)
 
-[## DEMO VIDEO](https://www.youtube.com/watch?v=39c9Dr18IhI)
+## [**DEMO VIDEO**](https://www.youtube.com/watch?v=39c9Dr18IhI)
 
 
 ## Included Prefabs
